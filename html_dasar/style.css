@@ -1,0 +1,21 @@
+.kotak {
+            display: flex;
+            width: 150px;
+            height: 150px;
+            border: 2px solid black;
+            display: inline-block;
+            text-align: center;
+            line-height: 150px;
+            font-size: 24px;
+            justify-content: center;
+            align-items: center;
+        }
+        .container {
+            display: flex;
+            width: 500px;  /* 3 boxes of 150px each */
+            height: 100vh; /* 3 boxes of 150px each */
+            flex-wrap: wrap; /* Allow wrapping to the next line */
+            margin: 0 auto; /* Center the container */
+            font-size: 0; /* Remove inline-block spacing */
+            gap: 10px; /* Optional: Add gap between boxes */
+        }
